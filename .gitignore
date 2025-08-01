@@ -2,7 +2,6 @@
 cmd/github-mcp-server/github-mcp-server
 
 # VSCode
-.vscode/*
 !.vscode/launch.json
 
 # Added by goreleaser init:
@@ -15,3 +14,5 @@ bin/
 
 # macOS
 .DS_Store
+config.bat
+node_modules
